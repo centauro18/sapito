@@ -1,2 +1,2 @@
 # sapito
-Mi pagina de afiliados de AliExpress
+Mi pagina de afiliados
