@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Descubre cómo se fabrican los audífonos, qué tipos existen y cuáles te convienen más. Guía de SapitoCouch Perú.">
+
+<meta name="theme-color" content="#15803d">
+
+<title>🐸 SapitoCouch | Guía completa de audífonos</title>
+
+<style>
+:root {
+  --verde: #15803d;
+  --verde-claro: #dcfce7;
+  --verde-oscuro: #14532d;
+  --fondo: #f5f8f5;
+  --texto: #1f2937;
+  --gris: #64748b;
+  --blanco: #ffffff;
+  --sombra: 0 8px 25px rgba(0,0,0,.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #15803d, #16a34a, #22c55e);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.logo {
+  font-size: 52px;
+  margin-bottom: 8px;
+}
+
+header h1 {
+  font-size: clamp(30px, 5vw, 45px);
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 17px;
+  opacity: .95;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: rgba(255,255,255,.18);
+  padding: 6px 15px;
+  border-radius: 30px;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--verde-oscuro);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+.container {
+  width: min(950px, 92%);
+  margin: 30px auto;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: var(--sombra);
+  border: 1px solid #edf2ed;
+}
+
+.card h2 {
+  color: var(--verde);
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.intro {
+  color: var(--gris);
+  margin-bottom: 20px;
+}
+
+.paso {
+  background: #f0fdf4;
+  border-left: 5px solid var(--verde);
+  padding: 16px;
+  margin: 13px 0;
+  border-radius: 10px;
+}
+
+.paso b {
+  color: var(--verde-oscuro);
+}
+
+.resumen {
+  background: var(--verde-claro);
+  border-radius: 12px;
+  padding: 17px;
+  margin-top: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.tipo {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: white;
+  border: 1px solid #e5eee5;
+  border-radius: 15px;
+  padding: 18px;
+  transition: .25s;
+}
+
+.tipo:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra);
+  border-color: #86efac;
+}
+
+.emoji {
+  font-size: 38px;
+  min-width: 45px;
+  text-align: center;
+}
+
+.tipo h3 {
+  font-size: 17px;
+  color: var(--verde-oscuro);
+  margin-bottom: 6px;
+}
+
+.tipo p {
+  font-size: 14px;
+  color: var(--gris);
+}
+
+.recomendacion {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  background: #f0fdf4;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 12px 0;
+}
+
+.recomendacion span {
+  font-size: 27px;
+}
+
+.recomendacion p {
+  font-size: 15px;
+}
+
+.aviso {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 22px;
+}
+
+.aviso h3 {
+  color: #c2410c;
+  margin-bottom: 5px;
+}
+
+.boton {
+  display: inline-block;
+  background: var(--verde);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 800;
+  margin-top: 15px;
+  transition: .2s;
+}
+
+.boton:hover {
+  background: var(--verde-oscuro);
+  transform: scale(1.03);
+}
+
+footer {
+  background: #14532d;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 45px;
+}
+
+footer p {
+  font-size: 14px;
+  opacity: .85;
+  margin: 5px;
+}
+
+@media(max-width: 650px) {
+  header {
+    padding: 40px 15px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .card {
+    padding: 20px 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .tipo {
+    padding: 14px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🐸</div>
+  <h1>SAPITOCOUCH</h1>
+  <p>Aprende, compara y compra inteligentemente.</p>
+  <div class="etiqueta">🎧 GUÍA COMPLETA DE AUDÍFONOS</div>
+</header>
+
+<nav aria-label="Navegación principal">
+  <a href="#fabricacion">Fabricación</a>
+  <a href="#tipos">Tipos</a>
+  <a href="#elegir">Cuál elegir</a>
+</nav>
+
+<main class="container">
+
+<section class="card" id="fabricacion">
+  <h2>🎧 ¿Cómo se fabrican los audífonos?</h2>
+
+  <p class="intro">
+    ¿Alguna vez te preguntaste cómo un pequeño dispositivo
+    puede reproducir música? Desde los audífonos económicos
+    hasta los profesionales, todos utilizan componentes
+    que trabajan juntos para producir sonido.
+  </p>
+
+  <div class="paso">
+    <b>1. El driver o transductor:</b>
+    Es el componente que convierte la señal eléctrica
+    en movimiento mecánico para producir sonido.
+    Generalmente utiliza un imán y una bobina.
+  </div>
+
+  <div class="paso">
+    <b>2. El diafragma:</b>
+    Es una membrana muy delgada que se mueve y genera
+    vibraciones en el aire. Estas vibraciones llegan
+    a nuestros oídos y las percibimos como música.
+  </div>
+
+  <div class="paso">
+    <b>3. La batería y el Bluetooth:</b>
+    Los modelos inalámbricos incorporan una batería
+    recargable y componentes electrónicos que reciben
+    el audio del celular mediante Bluetooth.
+  </div>
+
+  <div class="paso">
+    <b>4. La carcasa y las almohadillas:</b>
+    Protegen los componentes internos y proporcionan
+    comodidad. Su diseño influye en el aislamiento
+    del ruido y en la experiencia de uso.
+  </div>
+
+  <div class="paso">
+    <b>5. El micrófono y los controles:</b>
+    Muchos modelos incluyen micrófonos para llamadas,
+    botones o controles táctiles para cambiar canciones,
+    ajustar el volumen y responder llamadas.
+  </div>
+
+  <div class="resumen">
+    <b>💡 Dato importante:</b>
+    Un audífono más caro no siempre suena mejor.
+    También influyen la calidad del driver, su ajuste,
+    la afinación del sonido, los materiales y la electrónica.
+  </div>
+</section>
+
+<section class="card" id="tipos">
+  <h2>📚 Los 7 tipos de audífonos más populares</h2>
+
+  <p class="intro">
+    Cada tipo tiene ventajas y desventajas.
+    Descubre cuál se adapta mejor a tus necesidades.
+  </p>
+
+  <div class="grid">
+
+    <article class="tipo">
+      <div class="emoji">🔹</div>
+      <div>
+        <h3>1. In-Ear / De gomita</h3>
+        <p>
+          Se introducen en el canal auditivo.
+          Son pequeños, portátiles y pueden ofrecer
+          buen aislamiento del ruido.
+          Ideales para viajar y escuchar música.
+        </p>
+      </div>
+    </article>
+
+    <article class="tipo">
+      <div class="emoji">🎧</div>
+      <div>
+        <h3>2. On-Ear / Sobre la oreja</h3>
+        <p>
+          Se apoyan directamente sobre las orejas.
+          Son relativamente compactos y ligeros,
+          aunque pueden ejercer presión después
+          de varias horas.
+        </p>
+      </div>
+    </article>
+
+    <article class="tipo">
+      <div class="emoji">🎵</div>
+      <div>
+        <h3>3. Over-Ear / De casco</h3>
+        <p>
+          Rodean completamente las orejas.
+          Pueden ofrecer gran comodidad, buen sonido
+          y aislamiento. Son populares para estudiar,
+          trabajar y disfrutar de música.
+        </p>
+      </div>
+    </article>
+
+    <article class="tipo">
+      <div class="emoji">✨</div>
+      <div>
+        <h3>4. True Wireless</h3>
+        <p>
+          Son completamente inalámbricos y vienen
+          con un estuche de carga. Son prácticos
+          para llevar a cualquier lugar,
+          aunque es fácil perder uno.
+        </p>
+      </div>
+    </article>
+
+    <article class="tipo">
+      <div class="emoji">🔇</div>
+      <div>
+        <h3>5. Cancelación de ruido (ANC)</h3>
+        <p>
+          Utilizan micrófonos y tecnología electrónica
+          para reducir especialmente los ruidos constantes,
+          como motores y ventiladores. Ideales para viajar.
+        </p>
+      </div>
+    </article>
+
+    <article class="tipo">
+      <div class="emoji">🦴</div>
+      <div>
+        <h3>6. Conducción ósea</h3>
+        <p>
+          Transmiten vibraciones mediante los huesos
+          del cráneo sin cubrir el canal auditivo.
+          Son útiles para actividades al aire libre,
+          aunque no sustituyen la atención al tráfico.
+        </p>
+      </div>
+    </article>
+
+    <article class="tipo">
+      <div class="emoji">🎮</div>
+      <div>
+        <h3>7. Audífonos Gamer</h3>
+        <p>
+          Diseñados para videojuegos.
+          Generalmente incluyen micrófono,
+          almohadillas grandes y funciones
+          para mejorar la comunicación durante las partidas.
+        </p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="card" id="elegir">
+  <h2>✅ ¿Qué audífonos te convienen?</h2>
+
+  <p class="intro">
+    No necesitas gastar demasiado.
+    Lo importante es elegir según el uso que les darás.
+  </p>
+
+  <div class="recomendacion">
+    <span>💰</span>
+    <p>
+      <b>Si tienes poco presupuesto:</b><br>
+      Busca audífonos In-Ear con cable.
+      Suelen ofrecer buena relación calidad-precio.
+    </p>
+  </div>
+
+  <div class="recomendacion">
+    <span>📚</span>
+    <p>
+      <b>Si estudias o trabajas:</b><br>
+      Elige unos Over-Ear cómodos.
+      Si necesitas concentración, considera ANC.
+    </p>
+  </div>
+
+  <div class="recomendacion">
+    <span>🏃</span>
+    <p>
+      <b>Si haces deporte:</b><br>
+      Busca modelos resistentes al sudor,
+      con buen ajuste y certificación IP adecuada.
+    </p>
+  </div>
+
+  <div class="recomendacion">
+    <span>🎮</span>
+    <p>
+      <b>Si juegas videojuegos:</b><br>
+      Prioriza un buen micrófono, comodidad
+      y baja latencia.
+    </p>
+  </div>
+
+  <div class="recomendacion">
+    <span>✈️</span>
+    <p>
+      <b>Si viajas frecuentemente:</b><br>
+      Unos Over-Ear con cancelación activa
+      de ruido pueden ser una excelente elección.
+    </p>
+  </div>
+
+  <div class="aviso">
+    <h3>🐸 ¡Próximamente en Sapitofertas!</h3>
+    <p>
+      Estamos preparando una selección de ofertas
+      de audífonos para todos los presupuestos.
+      Queremos ayudarte a encontrar buenos productos
+      a precios accesibles en Perú.
+    </p>
+    <p><b>¡Compra inteligentemente y ahorra con Sapitofertas!</b></p>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <h3>🐸 SAPITO</h3>
+  <p>Comparte, descubre y ahorra.</p>
+  <p>📍 Chiclayo, Perú</p>
+  <p>© 2026 Sapito. Todos los derechos reservados.</p>
+  <p>Página informativa. No somos una tienda oficial.</p>
+</footer>
+
+</body>
+</html>
+
