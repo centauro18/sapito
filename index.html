@@ -4,296 +4,283 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Recomendaciones independientes de productos disponibles en AliExpress para compradores de Perú. Guías y comparativas de productos.">
+<meta name="description" content="Descubre cómo se fabrican los audífonos, qué tipos existen y cuáles te convienen más. Guía de SapitoCouch Perú.">
 
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#171717">
+<meta name="theme-color" content="#15803d">
 
-<title>Recomendados Perú | Guías y productos de AliExpress</title>
+<title>🐸 SapitoCouch | Guía completa de audífonos</title>
 
 <style>
 :root {
-  --primary: #e63216;
-  --dark: #171717;
-  --background: #f5f6f8;
-  --white: #fff;
-  --text: #252525;
-  --muted: #686868;
-  --radius: 16px;
-  --shadow: 0 5px 22px rgba(0,0,0,.06);
+  --verde: #15803d;
+  --verde-claro: #dcfce7;
+  --verde-oscuro: #14532d;
+  --fondo: #f5f8f5;
+  --texto: #1f2937;
+  --gris: #64748b;
+  --blanco: #ffffff;
+  --sombra: 0 8px 25px rgba(0,0,0,.06);
 }
 
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--background);
-  color: var(--text);
-  line-height: 1.65;
-}
-
-a {
-  color: inherit;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.7;
 }
 
 header {
-  background: var(--dark);
+  background: linear-gradient(135deg, #15803d, #16a34a, #22c55e);
   color: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-}
-
-.header-inner {
-  max-width: 1100px;
-  min-height: 68px;
-  margin: auto;
-  padding: 12px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  text-align: center;
+  padding: 55px 20px;
 }
 
 .logo {
-  font-size: 21px;
-  font-weight: 800;
-  text-decoration: none;
-}
-
-.menu-btn {
-  border: 0;
-  background: transparent;
-  color: white;
-  font-size: 27px;
-  cursor: pointer;
-  padding: 5px 10px;
-}
-
-nav {
-  display: none;
-  background: #222;
-  padding: 10px 20px;
-}
-
-nav.show {
-  display: block;
-}
-
-nav a {
-  display: block;
-  color: white;
-  max-width: 1100px;
-  margin: auto;
-  padding: 11px 5px;
-  text-decoration: none;
-  border-bottom: 1px solid #444;
-}
-
-nav a:hover {
-  color: #ff806a;
-}
-
-section {
-  width: min(100% - 32px, 1000px);
-  margin: auto;
-  padding: 35px 0;
-}
-
-.hero {
-  text-align: center;
-  background: var(--white);
-  padding: 55px 25px;
-  border-radius: 20px;
-  box-shadow: var(--shadow);
-}
-
-.hero h1 {
-  font-size: clamp(27px, 5vw, 43px);
-  line-height: 1.2;
-  margin-bottom: 18px;
-}
-
-.hero p {
-  max-width: 650px;
-  margin: auto;
-  color: var(--muted);
-}
-
-.notice {
-  margin: 20px 0;
-  padding: 17px;
-  background: #fff5e9;
-  border: 1px solid #f0d5b4;
-  border-radius: 12px;
-  font-size: 14px;
-  color: #65441e;
-}
-
-.btn {
-  display: inline-block;
-  background: var(--primary);
-  color: white;
-  padding: 13px 22px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 20px;
-  transition: .2s;
-}
-
-.btn:hover {
-  background: #bd2913;
-  transform: translateY(-2px);
-}
-
-h2 {
-  font-size: 25px;
-  margin-bottom: 17px;
-}
-
-h3 {
+  font-size: 52px;
   margin-bottom: 8px;
 }
 
-.products {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+header h1 {
+  font-size: clamp(30px, 5vw, 45px);
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 17px;
+  opacity: .95;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: rgba(255,255,255,.18);
+  padding: 6px 15px;
+  border-radius: 30px;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--verde-oscuro);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+.container {
+  width: min(950px, 92%);
+  margin: 30px auto;
 }
 
 .card {
   background: white;
-  border-radius: var(--radius);
-  padding: 24px;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
+  padding: 28px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: var(--sombra);
+  border: 1px solid #edf2ed;
 }
 
-.card p {
-  color: var(--muted);
-  font-size: 14px;
+.card h2 {
+  color: var(--verde);
+  font-size: 25px;
+  margin-bottom: 15px;
 }
 
-.tag {
-  display: inline-block;
-  align-self: flex-start;
-  padding: 5px 11px;
-  background: #fce9e5;
-  color: #bd2913;
-  border-radius: 30px;
-  font-size: 12px;
-  font-weight: bold;
-  margin-bottom: 12px;
-}
-
-.card ul {
-  padding-left: 20px;
-  margin-top: 14px;
-  font-size: 14px;
-  flex-grow: 1;
-}
-
-.card .btn {
-  text-align: center;
-}
-
-.small {
-  font-size: 12px !important;
-  margin-top: 12px;
-}
-
-.box {
-  background: white;
-  padding: 25px;
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
+.intro {
+  color: var(--gris);
   margin-bottom: 20px;
 }
 
-.box p {
-  margin-bottom: 12px;
+.paso {
+  background: #f0fdf4;
+  border-left: 5px solid var(--verde);
+  padding: 16px;
+  margin: 13px 0;
+  border-radius: 10px;
 }
 
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 18px 0;
+.paso b {
+  color: var(--verde-oscuro);
+}
+
+.resumen {
+  background: var(--verde-claro);
+  border-radius: 12px;
+  padding: 17px;
+  margin-top: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.tipo {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: white;
+  border: 1px solid #e5eee5;
+  border-radius: 15px;
+  padding: 18px;
+  transition: .25s;
+}
+
+.tipo:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra);
+  border-color: #86efac;
+}
+
+.emoji {
+  font-size: 38px;
+  min-width: 45px;
+  text-align: center;
+}
+
+.tipo h3 {
+  font-size: 17px;
+  color: var(--verde-oscuro);
+  margin-bottom: 6px;
+}
+
+.tipo p {
   font-size: 14px;
+  color: var(--gris);
 }
 
-td, th {
-  border: 1px solid #ddd;
-  padding: 12px;
-  text-align: left;
+.recomendacion {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  background: #f0fdf4;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 12px 0;
 }
 
-th {
-  background: var(--dark);
+.recomendacion span {
+  font-size: 27px;
+}
+
+.recomendacion p {
+  font-size: 15px;
+}
+
+.aviso {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 22px;
+}
+
+.aviso h3 {
+  color: #c2410c;
+  margin-bottom: 5px;
+}
+
+.boton {
+  display: inline-block;
+  background: var(--verde);
   color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 800;
+  margin-top: 15px;
+  transition: .2s;
+}
+
+.boton:hover {
+  background: var(--verde-oscuro);
+  transform: scale(1.03);
 }
 
 footer {
-  background: var(--dark);
-  color: #ddd;
-  text-align: center;
-  padding: 30px 20px;
-  font-size: 13px;
-}
-
-footer a {
+  background: #14532d;
   color: white;
-  margin: 5px 8px;
-  display: inline-block;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 45px;
 }
 
-:focus-visible {
-  outline: 3px solid #ff806a;
-  outline-offset: 3px;
+footer p {
+  font-size: 14px;
+  opacity: .85;
+  margin: 5px;
 }
 
-@media (max-width: 650px) {
-  .products {
+@media(max-width: 650px) {
+  header {
+    padding: 40px 15px;
+  }
+
+  .container {
+    width: 94%;
+  }
+
+  .card {
+    padding: 20px 16px;
+  }
+
+  .grid {
     grid-template-columns: 1fr;
   }
 
-  section {
-    padding: 24px 0;
+  nav {
+    gap: 12px;
   }
 
-  .hero {
-    padding: 38px 19px;
-  }
-
-  .card, .box {
-    padding: 20px;
-  }
-
-  table {
+  nav a {
     font-size: 12px;
   }
 
-  td, th {
-    padding: 8px;
+  .tipo {
+    padding: 14px;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media(prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
   *, *::before, *::after {
-    transition: none !important;
+    transition-duration: .01ms !important;
   }
 }
 </style>
@@ -302,404 +289,252 @@ footer a {
 <body>
 
 <header>
-  <div class="header-inner">
-    <a class="logo" href="#inicio">Recomendados Perú 🇵🇪</a>
-
-    <button
-      class="menu-btn"
-      id="menuBtn"
-      aria-label="Abrir menú"
-      aria-expanded="false"
-      aria-controls="menu">
-      ☰
-    </button>
-  </div>
-
-  <nav id="menu" aria-label="Navegación principal">
-    <a href="#inicio">Inicio</a>
-    <a href="#productos">Productos</a>
-    <a href="#guia">Guías</a>
-    <a href="#nosotros">Sobre nosotros</a>
-    <a href="#privacidad">Privacidad</a>
-    <a href="#terminos">Términos y condiciones</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+  <div class="logo">🐸</div>
+  <h1>SAPITOCOUCH</h1>
+  <p>Aprende, compara y compra inteligentemente.</p>
+  <div class="etiqueta">🎧 GUÍA COMPLETA DE AUDÍFONOS</div>
 </header>
 
-<main>
+<nav aria-label="Navegación principal">
+  <a href="#fabricacion">Fabricación</a>
+  <a href="#tipos">Tipos</a>
+  <a href="#elegir">Cuál elegir</a>
+</nav>
 
-<section id="inicio">
-  <div class="hero">
-    <h1>Descubre productos interesantes para tu día a día</h1>
+<main class="container">
 
-    <p>
-      Compartimos recomendaciones, comparativas y guías
-      de productos que puedes encontrar en AliExpress
-      y consultar desde Perú.
-    </p>
+<section class="card" id="fabricacion">
+  <h2>🎧 ¿Cómo se fabrican los audífonos?</h2>
 
-    <a class="btn" href="#productos">Explorar recomendaciones</a>
-  </div>
-
-  <div class="notice">
-    <strong>Transparencia:</strong>
-    Este sitio participa en un programa de afiliados.
-    Algunos enlaces pueden generar una comisión para nosotros
-    si realizas una compra, sin costo adicional para ti.
-    No somos AliExpress ni representamos oficialmente a esa empresa.
-  </div>
-</section>
-
-<section id="productos">
-  <h2>Productos recomendados</h2>
-
-  <p style="color:#686868;margin-bottom:20px">
-    Consulta las características, disponibilidad y condiciones
-    directamente en la publicación del vendedor.
+  <p class="intro">
+    ¿Alguna vez te preguntaste cómo un pequeño dispositivo
+    puede reproducir música? Desde los audífonos económicos
+    hasta los profesionales, todos utilizan componentes
+    que trabajan juntos para producir sonido.
   </p>
 
-  <div class="products">
+  <div class="paso">
+    <b>1. El driver o transductor:</b>
+    Es el componente que convierte la señal eléctrica
+    en movimiento mecánico para producir sonido.
+    Generalmente utiliza un imán y una bobina.
+  </div>
 
-    <article class="card">
-      <span class="tag">Recomendación</span>
+  <div class="paso">
+    <b>2. El diafragma:</b>
+    Es una membrana muy delgada que se mueve y genera
+    vibraciones en el aire. Estas vibraciones llegan
+    a nuestros oídos y las percibimos como música.
+  </div>
 
-      <h3>Audífonos Bluetooth</h3>
+  <div class="paso">
+    <b>3. La batería y el Bluetooth:</b>
+    Los modelos inalámbricos incorporan una batería
+    recargable y componentes electrónicos que reciben
+    el audio del celular mediante Bluetooth.
+  </div>
 
-      <p>
-        Una alternativa para quienes buscan audífonos
-        inalámbricos para escuchar música y realizar llamadas.
-      </p>
+  <div class="paso">
+    <b>4. La carcasa y las almohadillas:</b>
+    Protegen los componentes internos y proporcionan
+    comodidad. Su diseño influye en el aislamiento
+    del ruido y en la experiencia de uso.
+  </div>
 
-      <ul>
-        <li>Conectividad inalámbrica.</li>
-        <li>Diseños y modelos variados.</li>
-        <li>Diferentes opciones de autonomía.</li>
-      </ul>
+  <div class="paso">
+    <b>5. El micrófono y los controles:</b>
+    Muchos modelos incluyen micrófonos para llamadas,
+    botones o controles táctiles para cambiar canciones,
+    ajustar el volumen y responder llamadas.
+  </div>
 
-      <a
-        class="btn"
-        href="https://es.aliexpress.com/wholesale?SearchText=Audifonos+Bluetooth"
-        target="_blank"
-        rel="sponsored nofollow noopener noreferrer">
-        Consultar en AliExpress →
-      </a>
+  <div class="resumen">
+    <b>💡 Dato importante:</b>
+    Un audífono más caro no siempre suena mejor.
+    También influyen la calidad del driver, su ajuste,
+    la afinación del sonido, los materiales y la electrónica.
+  </div>
+</section>
 
-      <p class="small">
-        Las características, el precio y la disponibilidad
-        dependen del producto y del vendedor seleccionado.
-      </p>
+<section class="card" id="tipos">
+  <h2>📚 Los 7 tipos de audífonos más populares</h2>
+
+  <p class="intro">
+    Cada tipo tiene ventajas y desventajas.
+    Descubre cuál se adapta mejor a tus necesidades.
+  </p>
+
+  <div class="grid">
+
+    <article class="tipo">
+      <div class="emoji">🔹</div>
+      <div>
+        <h3>1. In-Ear / De gomita</h3>
+        <p>
+          Se introducen en el canal auditivo.
+          Son pequeños, portátiles y pueden ofrecer
+          buen aislamiento del ruido.
+          Ideales para viajar y escuchar música.
+        </p>
+      </div>
     </article>
 
-    <article class="card">
-      <span class="tag">Recomendación</span>
+    <article class="tipo">
+      <div class="emoji">🎧</div>
+      <div>
+        <h3>2. On-Ear / Sobre la oreja</h3>
+        <p>
+          Se apoyan directamente sobre las orejas.
+          Son relativamente compactos y ligeros,
+          aunque pueden ejercer presión después
+          de varias horas.
+        </p>
+      </div>
+    </article>
 
-      <h3>Smartwatch T800 Ultra 2</h3>
+    <article class="tipo">
+      <div class="emoji">🎵</div>
+      <div>
+        <h3>3. Over-Ear / De casco</h3>
+        <p>
+          Rodean completamente las orejas.
+          Pueden ofrecer gran comodidad, buen sonido
+          y aislamiento. Son populares para estudiar,
+          trabajar y disfrutar de música.
+        </p>
+      </div>
+    </article>
 
-      <p>
-        Reloj inteligente que puedes comparar con otros modelos
-        según sus características y compatibilidad.
-      </p>
+    <article class="tipo">
+      <div class="emoji">✨</div>
+      <div>
+        <h3>4. True Wireless</h3>
+        <p>
+          Son completamente inalámbricos y vienen
+          con un estuche de carga. Son prácticos
+          para llevar a cualquier lugar,
+          aunque es fácil perder uno.
+        </p>
+      </div>
+    </article>
 
-      <ul>
-        <li>Diseños de pantalla variados.</li>
-        <li>Funciones que dependen del modelo.</li>
-        <li>Opciones de conexión con teléfonos compatibles.</li>
-      </ul>
+    <article class="tipo">
+      <div class="emoji">🔇</div>
+      <div>
+        <h3>5. Cancelación de ruido (ANC)</h3>
+        <p>
+          Utilizan micrófonos y tecnología electrónica
+          para reducir especialmente los ruidos constantes,
+          como motores y ventiladores. Ideales para viajar.
+        </p>
+      </div>
+    </article>
 
-      <a
-        class="btn"
-        href="https://es.aliexpress.com/wholesale?SearchText=Smartwatch+T800+Ultra+2"
-        target="_blank"
-        rel="sponsored nofollow noopener noreferrer">
-        Consultar en AliExpress →
-      </a>
+    <article class="tipo">
+      <div class="emoji">🦴</div>
+      <div>
+        <h3>6. Conducción ósea</h3>
+        <p>
+          Transmiten vibraciones mediante los huesos
+          del cráneo sin cubrir el canal auditivo.
+          Son útiles para actividades al aire libre,
+          aunque no sustituyen la atención al tráfico.
+        </p>
+      </div>
+    </article>
 
-      <p class="small">
-        Comprueba las especificaciones reales en la publicación
-        del vendedor antes de comprar.
-      </p>
+    <article class="tipo">
+      <div class="emoji">🎮</div>
+      <div>
+        <h3>7. Audífonos Gamer</h3>
+        <p>
+          Diseñados para videojuegos.
+          Generalmente incluyen micrófono,
+          almohadillas grandes y funciones
+          para mejorar la comunicación durante las partidas.
+        </p>
+      </div>
     </article>
 
   </div>
 </section>
 
-<section id="guia">
-  <h2>Guías para elegir productos</h2>
+<section class="card" id="elegir">
+  <h2>✅ ¿Qué audífonos te convienen?</h2>
 
-  <div class="box">
-    <h3>¿Cómo elegir un smartwatch?</h3>
+  <p class="intro">
+    No necesitas gastar demasiado.
+    Lo importante es elegir según el uso que les darás.
+  </p>
 
+  <div class="recomendacion">
+    <span>💰</span>
     <p>
-      Antes de elegir un reloj inteligente, conviene comparar
-      sus características y comprobar que sean compatibles
-      con tus necesidades.
-    </p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Característica</th>
-          <th>Qué comprobar</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Pantalla</td>
-          <td>Tipo, tamaño y resolución.</td>
-        </tr>
-        <tr>
-          <td>Batería</td>
-          <td>Capacidad y autonomía anunciada.</td>
-        </tr>
-        <tr>
-          <td>Compatibilidad</td>
-          <td>Android, iOS y aplicación requerida.</td>
-        </tr>
-        <tr>
-          <td>Funciones</td>
-          <td>Funciones realmente disponibles.</td>
-        </tr>
-        <tr>
-          <td>Garantía</td>
-          <td>Condiciones ofrecidas por el vendedor.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p>
-      <strong>Consejo:</strong>
-      No elijas únicamente por la apariencia o el precio.
-      Revisa las opiniones, las especificaciones y las condiciones
-      de compra antes de realizar tu pedido.
+      <b>Si tienes poco presupuesto:</b><br>
+      Busca audífonos In-Ear con cable.
+      Suelen ofrecer buena relación calidad-precio.
     </p>
   </div>
-</section>
 
-<section id="nosotros">
-  <h2>Sobre nosotros</h2>
-
-  <div class="box">
+  <div class="recomendacion">
+    <span>📚</span>
     <p>
-      Recomendados Perú es un sitio independiente dedicado
-      a compartir recomendaciones, información y guías
-      sobre productos disponibles en plataformas de comercio
-      electrónico.
-    </p>
-
-    <p>
-      Nuestro objetivo es ayudar a los visitantes a comparar
-      alternativas y encontrar información útil antes de comprar.
-    </p>
-
-    <p>
-      No somos una tienda, no recibimos pagos por productos
-      ni gestionamos pedidos, envíos o devoluciones.
-    </p>
-
-    <p>
-      Tampoco somos propietarios, representantes ni socios
-      comerciales oficiales de la marca AliExpress.
+      <b>Si estudias o trabajas:</b><br>
+      Elige unos Over-Ear cómodos.
+      Si necesitas concentración, considera ANC.
     </p>
   </div>
-</section>
 
-<section id="privacidad">
-  <h2>Política de privacidad</h2>
-
-  <div class="box">
-
-    <h3>1. Responsable del sitio</h3>
+  <div class="recomendacion">
+    <span>🏃</span>
     <p>
-      El responsable de este sitio es Recomendados Perú.
-      Para consultas relacionadas con privacidad puedes escribir
-      al correo de contacto indicado al final de esta página.
+      <b>Si haces deporte:</b><br>
+      Busca modelos resistentes al sudor,
+      con buen ajuste y certificación IP adecuada.
     </p>
-
-    <h3>2. Información personal</h3>
-    <p>
-      Este sitio no solicita datos bancarios, contraseñas
-      ni información de pago. No disponemos de formularios
-      de registro ni de compra en esta página.
-    </p>
-
-    <h3>3. Datos técnicos</h3>
-    <p>
-      El proveedor de alojamiento web puede procesar información
-      técnica como dirección IP, navegador, fecha de acceso
-      y registros del servidor para prestar y proteger el servicio.
-    </p>
-
-    <h3>4. Enlaces de afiliados</h3>
-    <p>
-      Algunos enlaces pueden contener identificadores de afiliación.
-      Si accedes a AliExpress, dicha plataforma puede utilizar
-      tecnologías de seguimiento para atribuir visitas y compras
-      conforme a sus propias políticas.
-    </p>
-
-    <h3>5. Cookies y tecnologías similares</h3>
-    <p>
-      Este sitio no instala deliberadamente cookies propias
-      de publicidad o analítica mediante el código aquí publicado.
-      Sin embargo, el alojamiento y los servicios externos
-      pueden utilizar tecnologías propias.
-    </p>
-
-    <h3>6. Terceros</h3>
-    <p>
-      Cuando visitas enlaces externos, pasas a estar sujeto
-      a las políticas de privacidad y condiciones de esos servicios.
-      Recomendamos revisar la política de AliExpress antes de comprar.
-    </p>
-
-    <h3>7. Derechos del usuario</h3>
-    <p>
-      Puedes solicitar información, actualización, rectificación,
-      cancelación u oposición al tratamiento de tus datos,
-      según corresponda conforme a la legislación peruana.
-    </p>
-
-    <h3>8. Modificaciones</h3>
-    <p>
-      Esta política puede actualizarse para reflejar cambios
-      legales, técnicos o en los servicios utilizados.
-    </p>
-
-    <p><strong>Última actualización: diciembre de 2026.</strong></p>
   </div>
-</section>
 
-<section id="terminos">
-  <h2>Términos y condiciones</h2>
-
-  <div class="box">
-
-    <h3>1. Finalidad</h3>
+  <div class="recomendacion">
+    <span>🎮</span>
     <p>
-      Este sitio proporciona contenido informativo,
-      comparaciones y recomendaciones de productos.
+      <b>Si juegas videojuegos:</b><br>
+      Prioriza un buen micrófono, comodidad
+      y baja latencia.
     </p>
-
-    <h3>2. Relación con AliExpress</h3>
-    <p>
-      Recomendados Perú es independiente y no pertenece
-      a AliExpress. La mención de la plataforma tiene
-      una finalidad exclusivamente informativa y comercial.
-    </p>
-
-    <h3>3. Afiliación</h3>
-    <p>
-      Podemos recibir comisiones por compras realizadas
-      mediante determinados enlaces de afiliados.
-      Esto no implica un incremento del precio para el usuario
-      por parte de nuestro sitio.
-    </p>
-
-    <h3>4. Precios y disponibilidad</h3>
-    <p>
-      Los precios, descuentos, características, promociones,
-      gastos de envío e impuestos pueden cambiar.
-      La información definitiva es la mostrada por AliExpress
-      durante el proceso de compra.
-    </p>
-
-    <h3>5. Compras y devoluciones</h3>
-    <p>
-      Las compras se realizan directamente en AliExpress
-      con el vendedor correspondiente. Los pagos, envíos,
-      garantías, reembolsos y devoluciones se rigen por
-      las condiciones aplicables de esa plataforma y del vendedor.
-    </p>
-
-    <h3>6. Exactitud de la información</h3>
-    <p>
-      Procuramos ofrecer información útil y actualizada.
-      No obstante, recomendamos verificar las especificaciones
-      directamente en la publicación original del producto.
-    </p>
-
-    <h3>7. Propiedad intelectual</h3>
-    <p>
-      Las marcas y nombres comerciales mencionados pertenecen
-      a sus respectivos titulares. No afirmamos ser propietarios
-      ni representantes de dichas marcas.
-    </p>
-
-    <h3>8. Legislación aplicable</h3>
-    <p>
-      El uso de este sitio se encuentra sujeto a las disposiciones
-      legales aplicables en la República del Perú.
-    </p>
-
   </div>
-</section>
 
-<section id="contacto">
-  <h2>Contacto</h2>
-
-  <div class="box">
+  <div class="recomendacion">
+    <span>✈️</span>
     <p>
-      Para consultas, sugerencias o solicitudes relacionadas
-      con este sitio, puedes comunicarte con nosotros:
+      <b>Si viajas frecuentemente:</b><br>
+      Unos Over-Ear con cancelación activa
+      de ruido pueden ser una excelente elección.
     </p>
-
-    <p><strong>Nombre:</strong> Recomendados Perú</p>
-
-    <p>
-      <strong>Correo:</strong>
-      <a href="mailto:TU_CORREO_REAL@gmail.com">
-        TU_CORREO_REAL@gmail.com
-      </a>
-    </p>
-
-    <p><strong>Ubicación:</strong> Cajamarca, Perú</p>
   </div>
+
+  <div class="aviso">
+    <h3>🐸 ¡Próximamente en Sapito!</h3>
+    <p>
+      Estamos preparando una selección de ofertas
+      de audífonos para todos los presupuestos.
+      Queremos ayudarte a encontrar buenos productos
+      a precios accesibles en Perú.
+    </p>
+    <p><b>¡Compra inteligentemente y ahorra con Sapitofertas!</b></p>
+  </div>
+
 </section>
 
 </main>
 
 <footer>
-  <p>
-    Recomendados Perú es un sitio independiente
-    y no es una tienda oficial de AliExpress.
-  </p>
-
-  <p>
-    Las marcas mencionadas pertenecen a sus respectivos titulares.
-  </p>
-
-  <div>
-    <a href="#privacidad">Privacidad</a>
-    <a href="#terminos">Términos</a>
-    <a href="#contacto">Contacto</a>
-  </div>
-
-  <p>© 2026 Recomendados Perú. Todos los derechos reservados.</p>
+  <h3>🐸 SAPITO</h3>
+  <p>Comparte, descubre y ahorra.</p>
+  <p>📍 Chiclayo, Perú</p>
+  <p>© 2026 Sapito. Todos los derechos reservados.</p>
+  <p>Página informativa. No somos una tienda oficial.</p>
 </footer>
-
-<script>
-const menuBtn = document.getElementById("menuBtn");
-const menu = document.getElementById("menu");
-
-menuBtn.addEventListener("click", () => {
-  const isOpen = menu.classList.toggle("show");
-  menuBtn.setAttribute("aria-expanded", String(isOpen));
-  menuBtn.setAttribute(
-    "aria-label",
-    isOpen ? "Cerrar menú" : "Abrir menú"
-  );
-});
-
-menu.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", () => {
-    menu.classList.remove("show");
-    menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Abrir menú");
-  });
-});
-</script>
 
 </body>
 </html>
-
 
