@@ -3,147 +3,703 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Recomendados AliExpress Perú</title>
+
+<meta name="description" content="Recomendaciones independientes de productos disponibles en AliExpress para compradores de Perú. Guías y comparativas de productos.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#171717">
+
+<title>Recomendados Perú | Guías y productos de AliExpress</title>
+
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
-  body{background:#f5f5f5;color:#222}
-  header{background:#111;color:white;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
-  header b{font-size:18px}
-  .menu-btn{font-size:26px;background:none;border:none;color:white;cursor:pointer}
-  nav{display:none;background:#111;padding:15px 20px;position:sticky;top:53px;z-index:99}
-  nav a{display:block;color:white;text-decoration:none;padding:12px 0;border-bottom:1px solid #333;font-size:16px}
-  nav.show{display:block}
-  section{padding:20px;max-width:800px;margin:auto}
-  .card{background:white;border-radius:20px;padding:20px;margin:20px 0;box-shadow:0 4px 15px rgba(0,0,0,0.08);text-align:center}
-  .badge{background:#ff4747;color:white;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold}
-  .price{font-size:26px;font-weight:bold;color:#e62e04}
-  .old{color:#999;text-decoration:line-through;font-size:14px}
-  .btn{display:block;background:#e62e04;color:white;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:15px}
-  ul{text-align:left;line-height:1.8;font-size:14px;margin-top:10px}
-  .box{background:white;border-radius:20px;padding:25px;margin:20px 0;line-height:1.7;font-size:14px;color:#444}
-  h2{margin-bottom:10px}
-  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
-  td,th{border:1px solid #ddd;padding:8px;text-align:left}
-  th{background:#111;color:white}
-  footer{text-align:center;padding:20px;font-size:12px;color:#888}
+:root {
+  --primary: #e63216;
+  --dark: #171717;
+  --background: #f5f6f8;
+  --white: #fff;
+  --text: #252525;
+  --muted: #686868;
+  --radius: 16px;
+  --shadow: 0 5px 22px rgba(0,0,0,.06);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+header {
+  background: var(--dark);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1100px;
+  min-height: 68px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.menu-btn {
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+nav {
+  display: none;
+  background: #222;
+  padding: 10px 20px;
+}
+
+nav.show {
+  display: block;
+}
+
+nav a {
+  display: block;
+  color: white;
+  max-width: 1100px;
+  margin: auto;
+  padding: 11px 5px;
+  text-decoration: none;
+  border-bottom: 1px solid #444;
+}
+
+nav a:hover {
+  color: #ff806a;
+}
+
+section {
+  width: min(100% - 32px, 1000px);
+  margin: auto;
+  padding: 35px 0;
+}
+
+.hero {
+  text-align: center;
+  background: var(--white);
+  padding: 55px 25px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  font-size: clamp(27px, 5vw, 43px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+}
+
+.notice {
+  margin: 20px 0;
+  padding: 17px;
+  background: #fff5e9;
+  border: 1px solid #f0d5b4;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #65441e;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: #bd2913;
+  transform: translateY(-2px);
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 17px;
+}
+
+h3 {
+  margin-bottom: 8px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tag {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 5px 11px;
+  background: #fce9e5;
+  color: #bd2913;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.card ul {
+  padding-left: 20px;
+  margin-top: 14px;
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+.card .btn {
+  text-align: center;
+}
+
+.small {
+  font-size: 12px !important;
+  margin-top: 12px;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.box p {
+  margin-bottom: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 14px;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: var(--dark);
+  color: white;
+}
+
+footer {
+  background: var(--dark);
+  color: #ddd;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 13px;
+}
+
+footer a {
+  color: white;
+  margin: 5px 8px;
+  display: inline-block;
+}
+
+:focus-visible {
+  outline: 3px solid #ff806a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 24px 0;
+  }
+
+  .hero {
+    padding: 38px 19px;
+  }
+
+  .card, .box {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  td, th {
+    padding: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    transition: none !important;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-  <b>Recomendados 🇵🇪</b>
-  <button class="menu-btn" onclick="document.getElementById('menu').classList.toggle('show')">☰</button>
+  <div class="header-inner">
+    <a class="logo" href="#inicio">Recomendados Perú 🇵🇪</a>
+
+    <button
+      class="menu-btn"
+      id="menuBtn"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="menu">
+      ☰
+    </button>
+  </div>
+
+  <nav id="menu" aria-label="Navegación principal">
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#guia">Guías</a>
+    <a href="#nosotros">Sobre nosotros</a>
+    <a href="#privacidad">Privacidad</a>
+    <a href="#terminos">Términos y condiciones</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
 </header>
 
-<nav id="menu">
-  <a href="#inicio" onclick="cerrar()">🏠 Inicio</a>
-  <a href="#productos" onclick="cerrar()">🛍️ Productos</a>
-  <a href="#guia" onclick="cerrar()">📖 Guía</a>
-  <a href="#nosotros" onclick="cerrar()">👥 Nosotros</a>
-  <a href="#politica" onclick="cerrar()">📄 Política de Privacidad</a>
-  <a href="#contacto" onclick="cerrar()">📧 Contacto</a>
-</nav>
+<main>
 
-<!-- INICIO -->
 <section id="inicio">
-  <div class="card">
-    <h1>Los mejores productos de AliExpress con envío a Perú</h1>
-    <p style="margin-top:10px;color:#666;">Recomendaciones honestas, sin tienda oficial. Tú compras directo en AliExpress, seguro.</p>
-    <a class="btn" href="#productos">Ver Productos ↓</a>
+  <div class="hero">
+    <h1>Descubre productos interesantes para tu día a día</h1>
+
+    <p>
+      Compartimos recomendaciones, comparativas y guías
+      de productos que puedes encontrar en AliExpress
+      y consultar desde Perú.
+    </p>
+
+    <a class="btn" href="#productos">Explorar recomendaciones</a>
+  </div>
+
+  <div class="notice">
+    <strong>Transparencia:</strong>
+    Este sitio participa en un programa de afiliados.
+    Algunos enlaces pueden generar una comisión para nosotros
+    si realizas una compra, sin costo adicional para ti.
+    No somos AliExpress ni representamos oficialmente a esa empresa.
   </div>
 </section>
 
-<!-- PRODUCTOS -->
 <section id="productos">
-  <h2>🛍️ Productos</h2>
+  <h2>Productos recomendados</h2>
 
-  <!-- PRODUCTO 1 -->
-  <div class="card">
-    <span class="badge">OFERTA</span>
-    <h2 style="margin-top:10px;">Audífonos Bluetooth</h2>
-    <p style="color:#666;font-size:14px;">Sonido claro, bluetooth 5.3, estuche con carga</p>
-    <p style="margin:10px 0;"><span class="old">S/ 89.90</span> <span class="price">S/ 59.90</span></p>
-    <ul>
-      <li>✅ Bluetooth rápido y sin cortes</li>
-      <li>✅ Batería para todo el día</li>
-      <li>✅ Micrófono para llamadas</li>
-    </ul>
-    <a class="btn" href="https://es.aliexpress.com/wholesale?SearchText=Audifonos+Bluetooth" target="_blank">Ver en AliExpress →</a>
-    <p style="font-size:11px;color:#999;margin-top:8px;">Producto disponible en AliExpress. Precio referencial.</p>
-  </div>
+  <p style="color:#686868;margin-bottom:20px">
+    Consulta las características, disponibilidad y condiciones
+    directamente en la publicación del vendedor.
+  </p>
 
-  <!-- PRODUCTO 2 -->
-  <div class="card">
-    <span class="badge">MÁS VENDIDO</span>
-    <h2 style="margin-top:10px;">Smartwatch T800 Ultra 2</h2>
-    <p style="color:#666;font-size:14px;">Pantalla AMOLED 2.02" - Llamadas Bluetooth</p>
-    <p style="margin:10px 0;"><span class="old">S/ 199.90</span> <span class="price">S/ 119.90</span></p>
-    <ul>
-      <li>✅ Pantalla AMOLED brillante, se ve como celular</li>
-      <li>✅ Contesta llamadas y mensajes desde el reloj</li>
-      <li>✅ Mide pasos, corazón, oxígeno y sueño</li>
-      <li>✅ Batería de 5 días + correas intercambiables</li>
-    </ul>
-    <a class="btn" href="https://es.aliexpress.com/wholesale?SearchText=Smartwatch+T800+Ultra+2" target="_blank">Ver en AliExpress →</a>
-    <p style="font-size:11px;color:#999;margin-top:8px;">Producto disponible en AliExpress. Precio referencial.</p>
+  <div class="products">
+
+    <article class="card">
+      <span class="tag">Recomendación</span>
+
+      <h3>Audífonos Bluetooth</h3>
+
+      <p>
+        Una alternativa para quienes buscan audífonos
+        inalámbricos para escuchar música y realizar llamadas.
+      </p>
+
+      <ul>
+        <li>Conectividad inalámbrica.</li>
+        <li>Diseños y modelos variados.</li>
+        <li>Diferentes opciones de autonomía.</li>
+      </ul>
+
+      <a
+        class="btn"
+        href="https://es.aliexpress.com/wholesale?SearchText=Audifonos+Bluetooth"
+        target="_blank"
+        rel="sponsored nofollow noopener noreferrer">
+        Consultar en AliExpress →
+      </a>
+
+      <p class="small">
+        Las características, el precio y la disponibilidad
+        dependen del producto y del vendedor seleccionado.
+      </p>
+    </article>
+
+    <article class="card">
+      <span class="tag">Recomendación</span>
+
+      <h3>Smartwatch T800 Ultra 2</h3>
+
+      <p>
+        Reloj inteligente que puedes comparar con otros modelos
+        según sus características y compatibilidad.
+      </p>
+
+      <ul>
+        <li>Diseños de pantalla variados.</li>
+        <li>Funciones que dependen del modelo.</li>
+        <li>Opciones de conexión con teléfonos compatibles.</li>
+      </ul>
+
+      <a
+        class="btn"
+        href="https://es.aliexpress.com/wholesale?SearchText=Smartwatch+T800+Ultra+2"
+        target="_blank"
+        rel="sponsored nofollow noopener noreferrer">
+        Consultar en AliExpress →
+      </a>
+
+      <p class="small">
+        Comprueba las especificaciones reales en la publicación
+        del vendedor antes de comprar.
+      </p>
+    </article>
+
   </div>
 </section>
 
-<!-- GUÍA -->
 <section id="guia">
-  <h2>📖 Guía: Cómo elegir un Smartwatch</h2>
+  <h2>Guías para elegir productos</h2>
+
   <div class="box">
-    <p><b>No todos son iguales. Hay 3 tipos:</b></p>
+    <h3>¿Cómo elegir un smartwatch?</h3>
+
+    <p>
+      Antes de elegir un reloj inteligente, conviene comparar
+      sus características y comprobar que sean compatibles
+      con tus necesidades.
+    </p>
+
     <table>
-      <tr><th>Tipo</th><th>Pantalla</th><th>Precio</th></tr>
-      <tr><td>1. Básico</td><td>LCD opaca</td><td>S/ 40 - 80</td></tr>
-      <tr><td><b>2. Intermedio AMOLED ⭐</b></td><td><b>Brillante</b></td><td><b>S/ 90 - 180</b></td></tr>
-      <tr><td>3. Ultra</td><td>AMOLED grande</td><td>S/ 180 - 350</td></tr>
+      <thead>
+        <tr>
+          <th>Característica</th>
+          <th>Qué comprobar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Pantalla</td>
+          <td>Tipo, tamaño y resolución.</td>
+        </tr>
+        <tr>
+          <td>Batería</td>
+          <td>Capacidad y autonomía anunciada.</td>
+        </tr>
+        <tr>
+          <td>Compatibilidad</td>
+          <td>Android, iOS y aplicación requerida.</td>
+        </tr>
+        <tr>
+          <td>Funciones</td>
+          <td>Funciones realmente disponibles.</td>
+        </tr>
+        <tr>
+          <td>Garantía</td>
+          <td>Condiciones ofrecidas por el vendedor.</td>
+        </tr>
+      </tbody>
     </table>
-    <p style="margin-top:12px;"><b>Nuestra recomendación:</b> Elige el Tipo 2, Intermedio AMOLED. Se ve igualito a un Apple Watch, la pantalla brilla bonito y el precio sí lo paga la gente en Perú. El básico se ve barato y el Ultra es muy caro.</p>
+
+    <p>
+      <strong>Consejo:</strong>
+      No elijas únicamente por la apariencia o el precio.
+      Revisa las opiniones, las especificaciones y las condiciones
+      de compra antes de realizar tu pedido.
+    </p>
   </div>
 </section>
 
-<!-- NOSOTROS -->
 <section id="nosotros">
-  <h2>👥 Nosotros</h2>
-  <div class="box" style="text-align:center;">
-    Somos una página de recomendaciones desde Cajamarca, Perú.<br><br>
-    <b>No somos una tienda oficial ni vendemos directamente.</b> Buscamos, comparamos y recomendamos los mejores productos de AliExpress con envío a todo el Perú.<br><br>
-    Solo publicamos productos con buena calificación y vendedores confiables.<br><br>
-    Cuando te gusta un producto, te llevamos a AliExpress para que compres ahí de forma segura.
-  </div>
-</section>
+  <h2>Sobre nosotros</h2>
 
-<!-- POLÍTICA -->
-<section id="politica">
-  <h2>📄 Política de Privacidad</h2>
   <div class="box">
-    <b>1. Afiliados:</b> Esta página participa en el programa de afiliados de AliExpress. Cuando haces clic en "Ver en AliExpress" y compras, podemos ganar una pequeña comisión sin que a ti te cueste más.<br><br>
-    <b>2. Datos personales:</b> Nosotros NO pedimos ni guardamos tus datos, contraseñas ni datos de tu tarjeta. Cuando compras, lo haces directamente en la página segura de AliExpress.<br><br>
-    <b>3. Cookies:</b> AliExpress puede usar cookies para saber que llegaste desde nuestra recomendación.<br><br>
-    <b>4. Precios:</b> Los precios son referenciales y pueden cambiar en AliExpress sin previo aviso.<br><br>
-    <b>5. No somos tienda oficial:</b> No vendemos, no cobramos ni enviamos productos. Solo recomendamos.
+    <p>
+      Recomendados Perú es un sitio independiente dedicado
+      a compartir recomendaciones, información y guías
+      sobre productos disponibles en plataformas de comercio
+      electrónico.
+    </p>
+
+    <p>
+      Nuestro objetivo es ayudar a los visitantes a comparar
+      alternativas y encontrar información útil antes de comprar.
+    </p>
+
+    <p>
+      No somos una tienda, no recibimos pagos por productos
+      ni gestionamos pedidos, envíos o devoluciones.
+    </p>
+
+    <p>
+      Tampoco somos propietarios, representantes ni socios
+      comerciales oficiales de la marca AliExpress.
+    </p>
   </div>
 </section>
 
-<!-- CONTACTO -->
-<section id="contacto">
-  <h2>📧 Contacto</h2>
-  <div class="box" style="text-align:center;">
-    ¿Dudas sobre un producto? Escríbenos:<br>
-    <b>📧 tu-correo@gmail.com</b><br>
-    Cajamarca, Perú
+<section id="privacidad">
+  <h2>Política de privacidad</h2>
+
+  <div class="box">
+
+    <h3>1. Responsable del sitio</h3>
+    <p>
+      El responsable de este sitio es Recomendados Perú.
+      Para consultas relacionadas con privacidad puedes escribir
+      al correo de contacto indicado al final de esta página.
+    </p>
+
+    <h3>2. Información personal</h3>
+    <p>
+      Este sitio no solicita datos bancarios, contraseñas
+      ni información de pago. No disponemos de formularios
+      de registro ni de compra en esta página.
+    </p>
+
+    <h3>3. Datos técnicos</h3>
+    <p>
+      El proveedor de alojamiento web puede procesar información
+      técnica como dirección IP, navegador, fecha de acceso
+      y registros del servidor para prestar y proteger el servicio.
+    </p>
+
+    <h3>4. Enlaces de afiliados</h3>
+    <p>
+      Algunos enlaces pueden contener identificadores de afiliación.
+      Si accedes a AliExpress, dicha plataforma puede utilizar
+      tecnologías de seguimiento para atribuir visitas y compras
+      conforme a sus propias políticas.
+    </p>
+
+    <h3>5. Cookies y tecnologías similares</h3>
+    <p>
+      Este sitio no instala deliberadamente cookies propias
+      de publicidad o analítica mediante el código aquí publicado.
+      Sin embargo, el alojamiento y los servicios externos
+      pueden utilizar tecnologías propias.
+    </p>
+
+    <h3>6. Terceros</h3>
+    <p>
+      Cuando visitas enlaces externos, pasas a estar sujeto
+      a las políticas de privacidad y condiciones de esos servicios.
+      Recomendamos revisar la política de AliExpress antes de comprar.
+    </p>
+
+    <h3>7. Derechos del usuario</h3>
+    <p>
+      Puedes solicitar información, actualización, rectificación,
+      cancelación u oposición al tratamiento de tus datos,
+      según corresponda conforme a la legislación peruana.
+    </p>
+
+    <h3>8. Modificaciones</h3>
+    <p>
+      Esta política puede actualizarse para reflejar cambios
+      legales, técnicos o en los servicios utilizados.
+    </p>
+
+    <p><strong>Última actualización: diciembre de 2026.</strong></p>
   </div>
 </section>
+
+<section id="terminos">
+  <h2>Términos y condiciones</h2>
+
+  <div class="box">
+
+    <h3>1. Finalidad</h3>
+    <p>
+      Este sitio proporciona contenido informativo,
+      comparaciones y recomendaciones de productos.
+    </p>
+
+    <h3>2. Relación con AliExpress</h3>
+    <p>
+      Recomendados Perú es independiente y no pertenece
+      a AliExpress. La mención de la plataforma tiene
+      una finalidad exclusivamente informativa y comercial.
+    </p>
+
+    <h3>3. Afiliación</h3>
+    <p>
+      Podemos recibir comisiones por compras realizadas
+      mediante determinados enlaces de afiliados.
+      Esto no implica un incremento del precio para el usuario
+      por parte de nuestro sitio.
+    </p>
+
+    <h3>4. Precios y disponibilidad</h3>
+    <p>
+      Los precios, descuentos, características, promociones,
+      gastos de envío e impuestos pueden cambiar.
+      La información definitiva es la mostrada por AliExpress
+      durante el proceso de compra.
+    </p>
+
+    <h3>5. Compras y devoluciones</h3>
+    <p>
+      Las compras se realizan directamente en AliExpress
+      con el vendedor correspondiente. Los pagos, envíos,
+      garantías, reembolsos y devoluciones se rigen por
+      las condiciones aplicables de esa plataforma y del vendedor.
+    </p>
+
+    <h3>6. Exactitud de la información</h3>
+    <p>
+      Procuramos ofrecer información útil y actualizada.
+      No obstante, recomendamos verificar las especificaciones
+      directamente en la publicación original del producto.
+    </p>
+
+    <h3>7. Propiedad intelectual</h3>
+    <p>
+      Las marcas y nombres comerciales mencionados pertenecen
+      a sus respectivos titulares. No afirmamos ser propietarios
+      ni representantes de dichas marcas.
+    </p>
+
+    <h3>8. Legislación aplicable</h3>
+    <p>
+      El uso de este sitio se encuentra sujeto a las disposiciones
+      legales aplicables en la República del Perú.
+    </p>
+
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <div class="box">
+    <p>
+      Para consultas, sugerencias o solicitudes relacionadas
+      con este sitio, puedes comunicarte con nosotros:
+    </p>
+
+    <p><strong>Nombre:</strong> Recomendados Perú</p>
+
+    <p>
+      <strong>Correo:</strong>
+      <a href="mailto:TU_CORREO_REAL@gmail.com">
+        TU_CORREO_REAL@gmail.com
+      </a>
+    </p>
+
+    <p><strong>Ubicación:</strong> Cajamarca, Perú</p>
+  </div>
+</section>
+
+</main>
 
 <footer>
-  No es una tienda oficial. Página de recomendaciones de AliExpress.<br>
-  © 2026 Recomendados Perú
+  <p>
+    Recomendados Perú es un sitio independiente
+    y no es una tienda oficial de AliExpress.
+  </p>
+
+  <p>
+    Las marcas mencionadas pertenecen a sus respectivos titulares.
+  </p>
+
+  <div>
+    <a href="#privacidad">Privacidad</a>
+    <a href="#terminos">Términos</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+
+  <p>© 2026 Recomendados Perú. Todos los derechos reservados.</p>
 </footer>
 
 <script>
-function cerrar(){ document.getElementById('menu').classList.remove('show'); }
+const menuBtn = document.getElementById("menuBtn");
+const menu = document.getElementById("menu");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = menu.classList.toggle("show");
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
+  menuBtn.setAttribute(
+    "aria-label",
+    isOpen ? "Cerrar menú" : "Abrir menú"
+  );
+});
+
+menu.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    menu.classList.remove("show");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Abrir menú");
+  });
+});
 </script>
+
 </body>
 </html>
+
+
